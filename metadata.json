@@ -1,0 +1,7 @@
+{
+  "name": "RESBOS - AI Restaurant OS",
+  "description": "Next-generation AI-powered Restaurant Business Operating System featuring POS, Inventory, Analytics, and Gemini-powered insights.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
